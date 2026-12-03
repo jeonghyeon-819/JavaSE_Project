@@ -45,11 +45,12 @@ public class PersonEntity {
 
 	public void setSsn(String ssn) {
 		this.ssn = ssn;
-		//0508073457896
+		// 0508073457896
+		// 성별을 구분하고 싶을 때
 		char genderNum = ssn.charAt(6);
-		if(genderNum == '1' || genderNum == '3') {
+		if (genderNum == '1' || genderNum == '3') {
 			setGender('남');			
-		}else { //2,4
+		} else { //2,4
 			setGender('여');
 		}
 	}

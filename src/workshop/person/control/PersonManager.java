@@ -5,7 +5,8 @@ import workshop.person.entity.PersonEntity;
 public class PersonManager {
 	public static void main(String[] args) {
 		PersonManager pManager = new PersonManager();
-		//PersonEntity 배열 선언 및 생성
+		
+		// PersonEntity 배열 선언 및 생성
 		PersonEntity[] persons = new PersonEntity[10];
 		pManager.fillPersons(persons);
 		pManager.showPersons(persons);
@@ -18,7 +19,7 @@ public class PersonManager {
 		pManager.showPerson(persons, name);
 	}
 	
-	//PersonEntity 배열에 값을 채워 넣는 메서드
+	// PersonEntity 배열에 값을 채워 넣는 메서드
 	public void fillPersons(PersonEntity[] persons) {
 		persons[0] = new PersonEntity("이성호","7212121028102", "인천 계양구", "032-392-2932");
 		persons[1] = new PersonEntity("김하늘","7302132363217", "서울 강동구", "02-362-1932");
@@ -32,15 +33,16 @@ public class PersonManager {
 		persons[9] = new PersonEntity("최철수","7601211025101", "인천 계양구", "032-122-7832");
 	}
 	
-	//PersonEntity 배열의 값을 출력하는 메서드
+	// PersonEntity 배열의 값을 출력하는 메서드
 	public void showPersons(PersonEntity[] persons) {
+		// foreach 라고 하고 Ctrl + Enter 하면 하단의 for문이 나온다.
 		for (PersonEntity person : persons) {
 			System.out.println("[이름] " + person.getName() + "\t [성별] " + 
 					person.getGender() +  "\t [주소] " + person.getAddress());
 		}
 	}
 	
-	//입력받은 성별 값과 일치하는 PersonEntity 객체의 건수를 찾는 메서드
+	// 입력받은 성별 값과 일치하는 PersonEntity 객체의 건수를 찾는 메서드
 	public int findByGender(PersonEntity[] persons, char gender) {
 		int personCnt = 0;
 		for (PersonEntity person : persons) {
@@ -51,7 +53,7 @@ public class PersonManager {
 		return personCnt;
 	}
 	
-	//입력 받은 이름 값과 일치하는 PersonEntity 객체를 찾아서  세부정보를 출력하는 메서드
+	// 입력 받은 이름 값과 일치하는 PersonEntity 객체를 찾아서 세부정보를 출력하는 메서드
 	public void showPerson(PersonEntity[] persons, String name) {
 		for (PersonEntity person : persons) {
 			if(person.getName().equals(name)) {
