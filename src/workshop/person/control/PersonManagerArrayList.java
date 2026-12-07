@@ -8,7 +8,9 @@ import workshop.person.entity.PersonEntity;
 public class PersonManagerArrayList {
 	public static void main(String[] args) {
 		PersonManagerArrayList pManager = new PersonManagerArrayList();
+		
 		//PersonEntity 배열 선언 및 생성
+		// 왼쪽 오른쪽 안써도 되기에 오른쪽은 생략함
 		List<PersonEntity> persons = new ArrayList<>();
 		pManager.fillPersons(persons);
 		pManager.showPersons(persons);
