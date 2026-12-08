@@ -62,9 +62,11 @@ public class ManageBook {
 		if(pub instanceof Magazine) {
 			rate = 0.6;
 		}
+		
 		if(pub instanceof Novel) {
 			rate = 0.8;
 		}
+		
 		if(pub instanceof ReferenceBook) {
 			rate = 0.9;
 		}
