@@ -3,6 +3,7 @@ package workshop.animal.entity;
 public class Cat extends Animal implements Pet {
 	private String name;
 	
+	// 부모를 받아와야 하기에 super(다리수);
 	public Cat(String name) {
 		super(4);
 		this.name = name;
@@ -32,6 +33,5 @@ public class Cat extends Animal implements Pet {
 	public void eat() {
 		System.out.println("고양이는 생선을 먹어요!");		
 	}
-	
 	
 }
